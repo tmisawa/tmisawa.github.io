@@ -163,6 +163,12 @@ main {
   border-bottom: 1px solid var(--line);
 }
 
+@media (min-width: 761px) {
+  .section[id] {
+    scroll-margin-top: 40px;
+  }
+}
+
 .research-section {
   position: relative;
   isolation: isolate;
