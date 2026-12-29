@@ -58,10 +58,13 @@
                 Our tensor network calculations show that the thermal Hall current remains localized near the
                 edges on the 1/3 plateau.
                 On the 1/9 plateau, the current spreads into the bulk as the temperature decreases.
+                These results suggest that thermal Hall measurements near the two plateaus could help
+                distinguish the low-energy excitations of the two states.
               </p>
               <p lang="ja">
                 <strong><a href="https://arxiv.org/abs/2612.06856">本論文</a>では、スピン1/2のカゴメ反強磁性体における1/3および1/9磁化プラトー近傍の熱ホール効果を調べた。</strong>
                 テンソルネットワーク法による計算から、1/3磁化プラトーでは低温でも熱流が系の端に局在する一方、1/9磁化プラトーでは温度の低下とともに系の内部へと広がることを見出した。
+                これらの結果は、熱ホール効果の測定が二つの磁化プラトー状態における低エネルギー励起の違いを探る手がかりとなることを示唆している。
               </p>
             </div>
           </article>
@@ -88,14 +91,15 @@
                 The solver reproduces exact diagonalization results.
                 Our analysis of the development logs highlights the importance of providing a detailed
                 derivation of the algorithm and testing each step of the implementation.
-                The source code and development logs are available in the
-                <a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a> repository.
+                The code and development logs in the <a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a>
+                repository offer a practical guide for researchers who want to develop and validate their own
+                software with AI agents.
               </p>
               <p lang="ja">
                 <strong><a href="https://doi.org/10.51094/jxiv.6717">本論文</a>では、行列式量子モンテカルロ法を例に、AIコーディングエージェントが研究に使える科学技術計算ソフトウェアを一から開発できるかを検証した。</strong>
                 AIMHack 2026では、研究者の監督のもとでAIエージェントがハバード模型の計算プログラムを3日間で開発し、厳密対角化法の結果を再現した。
                 開発記録の分析から、アルゴリズムの詳細な導出を事前に用意し、実装の各段階でテストを行うことが重要であるとわかった。
-                ソースコードと開発記録は<a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a>で公開している。
+                <a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a>で公開したソースコードと開発記録は、研究者がAIエージェントを活用して独自の計算プログラムを開発・検証する際の指針となる。
               </p>
               <p class="release-note">
                 First release: <a href="https://github.com/tmisawa/SAI-QMC/releases/tag/v0.1">SAI-QMC v0.1</a>
@@ -119,21 +123,24 @@
               <p>
                 <strong>
                   In this <a href="https://doi.org/10.1103/s9sc-4m5y">paper</a>,
-                  we combine Bayesian optimization with exact diagonalization to estimate the spin Hamiltonian
-                  parameters of α-RuCl<sub>3</sub> from experimental magnetization curves.
+                  we propose a data-driven approach to determine the spin Hamiltonian parameters of the Kitaev
+                  candidate material α-RuCl<sub>3</sub> from experimental magnetization curves.
                 </strong>
-                In five independent optimization runs of 500 evaluations each, we obtain five parameter sets
-                that reproduce the measured magnetization curves well.
-                Comparing these sets, we find that the curves depend only weakly on the Kitaev interaction
-                <i>K</i>.
-                We then identify the best of the five sets by comparing the calculated spin structure factor
-                and magnetic susceptibility with experiment.
+                By combining Bayesian optimization with accurate low-energy solvers, we optimize the Kitaev,
+                off-diagonal, and Heisenberg interactions as well as the <i>g</i>-factor.
+                We find that the magnetization curves depend only weakly on the magnitude of the Kitaev
+                interaction <i>K</i>.
+                We identify the best of five candidate parameter sets by comparing the calculated spin
+                structure factor and magnetic susceptibility with experiment.
+                This work provides a systematic route for extracting effective spin Hamiltonians in quantum
+                magnets from experimental data.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/s9sc-4m5y">本論文</a>では、ベイズ最適化と厳密対角化法を組み合わせ、α-RuCl<sub>3</sub>の磁化曲線からスピンハミルトニアンのパラメータを推定した。</strong>
-                独立に5回の最適化を行い、いずれも500回の評価で実験の磁化過程をよく再現するパラメータセットを得た。
-                得られた5組を比較し、磁化曲線がKitaev相互作用 <i>K</i> の値にあまり依存しないことを見出した。
-                さらに、スピン構造因子と磁化率を計算し、実験結果と比較することで、5組の中から最適なパラメータセットを同定した。
+                <strong><a href="https://doi.org/10.1103/s9sc-4m5y">本論文</a>では、Kitaev候補物質 α-RuCl<sub>3</sub> のスピンハミルトニアンのパラメータを、実験で得られた磁化曲線からデータ駆動的に決定する手法を提案した。</strong>
+                ベイズ最適化と高精度な低エネルギーソルバーを組み合わせ、Kitaev相互作用、非対角相互作用、Heisenberg相互作用、<i>g</i> 因子を最適化した。
+                その結果、磁化曲線はKitaev相互作用 <i>K</i> の大きさにあまり依存しないことを見出した。
+                さらに、スピン構造因子と磁化率の計算結果を実験と比較し、磁化曲線を再現する5組の中から最適なパラメータセットを同定した。
+                本研究は、量子磁性体の有効スピン模型を実験データから系統的に決定する新しい道筋を与えるものである。
               </p>
             </div>
           </article>
@@ -153,17 +160,24 @@
               <p>
                 <strong>
                   In this <a href="https://doi.org/10.1103/52g1-n617">paper</a>,
-                  we show theoretically that the spin Seebeck effect occurs even at zero magnetic field in a
-                  junction between a compensated ferrimagnet and a normal metal.
+                  we study spin transport in a junction between a compensated ferrimagnet and a normal metal and
+                  predict a zero-field spin Seebeck effect despite the antiferromagnetic order.
                 </strong>
-                This effect originates from the isotropic spin splitting of the magnon modes.
-                Switching between the two Néel states reverses the sign of the spin Seebeck signal and shifts
-                the resonance frequency in spin pumping.
+                In a compensated ferrimagnet, the two sublattice magnetizations cancel in the ground state,
+                yet the inequivalent sublattices give rise to isotropic magnon spin splitting.
+                This splitting produces a spin Seebeck signal whose sign reverses when the Néel state is
+                switched.
+                The spin-pumping resonance frequency also depends on the Néel state.
+                These results suggest that compensated ferrimagnets could serve as building blocks for
+                spintronic memory devices that store information without a net magnetization.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/52g1-n617">本論文</a>では、補償フェリ磁性体と通常金属の接合系において、ゼロ磁場でもスピンゼーベック効果が生じることを理論的に示した。</strong>
-                この効果は、マグノンの等方的なスピン分裂に起因する。
-                さらに、二つのNéel状態を切り替えると、スピンゼーベック信号の符号が反転し、スピンポンピングの共鳴周波数が変化することを明らかにした。
+                <strong><a href="https://doi.org/10.1103/52g1-n617">本論文</a>では、補償フェリ磁性体と通常金属からなる接合系におけるスピン輸送を理論的に調べ、反強磁性的なスピン配列にもかかわらずゼロ磁場でスピンゼーベック効果が生じることを見出した。</strong>
+                補償フェリ磁性体では、基底状態で二つの副格子の磁化が打ち消し合う。
+                一方、二つの副格子は非等価であるため、マグノンは等方的なスピン分裂を示す。
+                このスピン分裂に起因するスピンゼーベック信号の符号は、Néel状態を切り替えると反転する。
+                また、スピンポンピングの共鳴周波数もNéel状態に依存する。
+                これらの結果は、補償フェリ磁性体が正味の磁化を伴わないスピントロニクスメモリ素子の有望な構成要素となる可能性を示している。
               </p>
             </div>
           </article>
@@ -184,12 +198,15 @@
               From the distribution of partition function zeros, we prove that a suitable external field
               opens an energy gap that remains finite in the thermodynamic limit.
               This result leads to an efficient quantum algorithm for estimating ground-state energies.
+              This opens a route to quantum simulations of systems such as the interacting Hofstadter model,
+              for which no sign-problem-free quantum Monte Carlo method is known.
             </p>
             <p lang="ja">
               <strong><a href="https://arxiv.org/abs/2609.23942">本論文</a>では、イジング模型に対して証明されたリー・ヤンの定理を、相互作用するフェルミオン系の広いクラスに拡張した。</strong>
               この定理は、引力ハバード模型や二部格子上のハーフフィリングの斥力ハバード模型などに適用できる。
               外場を複素数に拡張して分配関数の零点の分布を調べ、適切な外場を加えると熱力学極限でも有限のエネルギーギャップが開くことを示した。
               この結果から、基底状態エネルギーを効率よく推定する量子アルゴリズムを導いた。
+              この手法は、相互作用のあるHofstadter模型など、符号問題を回避できる量子モンテカルロ法が知られていない系の研究にも応用できる。
             </p>
           </article>
 
@@ -214,11 +231,14 @@
                 <i>p</i>-wave state coexists with ferromagnetism for either sign of the Kitaev interaction.
                 For antiferromagnetic Kitaev interactions, spin-singlet <i>d</i>+i<i>d</i>-wave pairing
                 becomes dominant at intermediate doping.
+                These findings suggest that experiments on carrier-doped Kitaev materials could reveal a phase
+                in which spin-triplet superconductivity and ferromagnetism coexist.
               </p>
               <p lang="ja">
                 <strong><a href="https://arxiv.org/abs/2608.03024">本論文</a>では、Kitaev量子スピン液体にホールをドープすると、スピン三重項 <i>p</i> 波超伝導をはじめとする特異な超伝導状態が現れることを示した。</strong>
                 多変数変分モンテカルロ法を用いて、低ドープ領域ではKitaev相互作用の符号によらず、スピン三重項 <i>p</i> 波超伝導と強磁性が共存することを見出した。
                 また、Kitaev相互作用が反強磁性的な場合には、中ドープ領域でスピン一重項 <i>d</i>+i<i>d</i> 波のペアリングが支配的になることを明らかにした。
+                これらの結果は、キャリアをドープしたKitaev物質が、スピン三重項超伝導と強磁性の共存を実現する有望な候補であることを示唆している。
               </p>
             </div>
           </article>
