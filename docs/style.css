@@ -291,6 +291,10 @@ main {
   margin: 4px 0 0;
 }
 
+.news-media a {
+  display: block;
+}
+
 .news-media img {
   display: block;
   width: 100%;

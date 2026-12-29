@@ -78,7 +78,9 @@
           <article class="research-item">
             <h3>Exotic quantum phases</h3>
             <p>
-              Compensated ferrimagnets
+              Topological altermagnetism
+              (<a href="https://arxiv.org/abs/2612.16170">arXiv2026</a>),
+              compensated ferrimagnets
               (<a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.156502">PRL2024</a>),
               many-body Chern insulator
               (<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.109.245114">PRB2024</a>),
@@ -122,7 +124,11 @@
           <article class="research-item">
             <h3>Quantum transport phenomena in topological materials</h3>
             <p>
-              Spin Seebeck effect in the Kitaev quantum spin liquid
+              Thermal Hall transport in the Kitaev model
+              (<a href="https://doi.org/10.1103/52n1-gzqp">PRR2026</a>),
+              spin current generation in compensated ferrimagnets
+              (<a href="https://doi.org/10.1103/52g1-n617">PRB2026</a>),
+              spin Seebeck effect in the Kitaev quantum spin liquid
               (<a href="https://journals.aps.org/prx/abstract/10.1103/PhysRevX.15.011050">PRX2025</a>),
               spin dynamics in the quantum spin liquid
               (<a href="https://journals.aps.org/prb/abstract/10.1103/PhysRevB.108.115117">PRB2023</a>),
@@ -137,7 +143,11 @@
           <article class="research-item">
             <h3>Quantum spin liquids</h3>
             <p>
-              Quantum spin liquid in dmit salts
+              Spin interactions in α-RuCl<sub>3</sub>
+              (<a href="https://doi.org/10.1103/s9sc-4m5y">PRB2026</a>),
+              superconductivity in the doped Kitaev model
+              (<a href="https://arxiv.org/abs/2608.03024">arXiv2026</a>),
+              quantum spin liquid in dmit salts
               (<a href="https://www.nature.com/articles/s41535-022-00452-8">npj Quantum Mater. 2022</a>,
               <a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.3.043224">PRR2021</a>,
               <a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.032072">PRR2020</a>),
@@ -173,121 +183,74 @@
         <div class="news-list">
           <article class="news-item news-item-with-media">
             <figure class="news-media">
-              <img src="assets/mvmc-logo.png" alt="mVMC logo">
+              <a href="https://arxiv.org/html/2512.19900v1#S2.F1">
+                <img src="assets/wannier-initial-orbitals.png" alt="Steps from Bloch wave functions at the Γ point to initial orbitals and Wannier functions">
+              </a>
             </figure>
             <div class="news-copy">
-              <time datetime="2026-06-29">2026. Jun. 29</time>
-              <h3>Julia-mVMC, a Julia port of mVMC, is released!</h3>
-              <p class="release-note">v0.1.0: 2026. May 14, v0.4.2: 2026. Jun. 29</p>
+              <time datetime="2026-12-17">2026. Dec. 17</time>
+              <h3>Choosing initial orbitals for Wannier functions</h3>
               <p>
-                <strong>
-                  We have released
-                  <a href="https://github.com/tmisawa/Julia-mVMC">Julia-mVMC</a>,
-                  a Julia port of the many-variable variational Monte Carlo solver
-                  <a href="https://github.com/issp-center-dev/mVMC">mVMC</a>
-                  for quantum lattice models.
-                </strong>
-                Julia-mVMC provides VMC parameter optimization and
-                physical-quantity calculations in Julia while keeping close
-                compatibility with the original C implementation.
-              </p>
-              <p>
-                The current release includes verified parameter-optimization paths,
-                experimental MPI support, parser utilities for mVMC Expert Mode
-                input files, and documentation with runnable examples.
+                <strong>Physical Review B accepted our
+                <a href="https://doi.org/10.1103/bvxw-nydy">paper on constructing Wannier functions</a>.</strong>
+                We use Bloch wave functions at the Γ point to
+                estimate where to center the initial orbitals and which orbital shapes to use.
+                We implemented this procedure in cif2qewan and tested it on materials ranging
+                from silicon to organic conductors.
               </p>
               <p lang="ja">
-                <strong>
-                  量子格子模型に対する多変数変分モンテカルロ法ソルバー
-                  <a href="https://github.com/issp-center-dev/mVMC">mVMC</a>
-                  の Julia 移植版である
-                  <a href="https://github.com/tmisawa/Julia-mVMC">Julia-mVMC</a>
-                  を公開しました。
-                </strong>
-                Julia-mVMC は、元の C 版 mVMC との互換性を重視しつつ、
-                Julia 上で変分パラメータ最適化や物理量計算を行うための
-                ソフトウェアです。
-              </p>
-              <p lang="ja">
-                現在のリリースでは、検証済みのパラメータ最適化機能、
-                実験的な MPI 対応、mVMC Expert Mode 入力ファイルのパーサ、
-                および実行可能なサンプルとドキュメントを整備しています。
+                <a href="https://doi.org/10.1103/bvxw-nydy">ワニエ関数の初期軌道を半自動で決める手法についての論文</a>が
+                Physical Review B に受理されました。Γ点のブロッホ波動関数から初期軌道の中心と形状を推定します。
+                この手法を cif2qewan に実装し、シリコンから有機導体まで、さまざまな物質で有効性を確認しました。
               </p>
             </div>
           </article>
 
           <article class="news-item news-item-with-media">
             <figure class="news-media">
-              <img
-                src="assets/ir-compression.png"
-                alt="Comparison of intermediate-representation basis functions and spheroidal wave functions"
-              >
+              <a href="https://arxiv.org/html/2612.16170v1#S0.F1">
+                <img src="assets/k3fe2se4-block-order.svg" alt="Block antiferromagnetic order in K₃Fe₂Se₄ and the resulting spin-polarized chains">
+              </a>
             </figure>
             <div class="news-copy">
-              <time datetime="2026-05-24">2026. May 24</time>
-              <h3>
-                Paper on the analytic origin of Green-function compression
-                in the intermediate representation is posted on arXiv
-              </h3>
+              <time datetime="2026-12-10">2026. Dec. 10</time>
+              <h3>Topological altermagnetism in K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub></h3>
               <p>
-                <strong>
-                  In this <a href="https://arxiv.org/abs/2605.24814">paper</a>,
-                  we clarify the mathematical origin of the remarkable compression
-                  capability of the intermediate representation (IR) basis for
-                  imaginary-time Green functions.
-                </strong>
-                By uncovering a finite-Laplace-transform
-                structure underlying the IR kernel, we show that the IR basis functions
-                are naturally connected to oblate spheroidal wave functions.
+                <strong>In a new <a href="https://arxiv.org/abs/2612.16170">arXiv preprint</a>, we show how
+                altermagnetism and topological edge states can coexist in K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub>.</strong>
+                Our first-principles calculations show that block antiferromagnetic order gives
+                rise to spin-polarized chains. Cutting these chains at the longer Fe–Fe bonds
+                produces spin-polarized states at the edges.
               </p>
               <p lang="ja">
-                <strong>
-                  <a href="https://arxiv.org/abs/2605.24814">本論文</a>では、
-                  虚時間グリーン関数を効率よく圧縮する
-                  中間表現（IR）基底の圧縮性能の数学的起源を明らかにした。
-                </strong>
-                IRカーネルの背後にある有限ラプラス変換構造を見出し、
-                IR基底関数が偏長回転楕円体波動関数と自然に結びつくことを示した。
-                本研究は、量子多体系計算におけるIR基底の有効性に
-                解析的な基礎を与えるものである。
+                K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub> における交替磁性とトポロジカルな端状態の共存を第一原理計算で示し、<a href="https://arxiv.org/abs/2612.16170">arXivに公開しました</a>。
+                ブロック型の反強磁性秩序によって、スピン偏極した一次元鎖が生じます。
+                この鎖を鉄原子間の距離が長い結合で切ると、端にスピン偏極した状態が現れます。
               </p>
             </div>
           </article>
 
           <article class="news-item news-item-with-media">
             <figure class="news-media">
-              <img
-                src="assets/kitaev-bayesian-optimization.png"
-                alt="Bayesian optimization workflow for spin Hamiltonian parameters"
-              >
+              <a href="https://arxiv.org/html/2507.16558v1#S3.F3">
+                <img src="assets/kitaev-thermal-hall.png" alt="Energy currents in a honeycomb lattice without and with a temperature gradient">
+              </a>
             </figure>
             <div class="news-copy">
-              <time datetime="2026-05-24">2026. May 24</time>
-              <h3>
-                Paper on Bayesian optimization of spin Hamiltonian parameters
-                in a Kitaev material is posted on arXiv
-              </h3>
+              <time datetime="2026-12-08">2026. Dec. 8</time>
+              <h3>Thermal Hall transport in the Kitaev model and its extensions</h3>
               <p>
-                <strong>
-                  In this <a href="https://arxiv.org/abs/2605.24857">paper</a>,
-                  we propose a data-driven approach to determine spin Hamiltonian
-                  parameters of the Kitaev candidate material α-RuCl₃ from experimental
-                  magnetization curves.
-                </strong>
-                By combining Bayesian optimization with accurate
-                low-energy solvers, we optimize the Kitaev, off-diagonal, and
-                Heisenberg interactions, as well as the g-factor.
+                <strong>Physical Review Research published our
+                <a href="https://doi.org/10.1103/52n1-gzqp">study of the thermal Hall effect in Kitaev spin liquids</a>.</strong>
+                Using finite-temperature tensor networks, we found that the thermal Hall
+                conductivity divided by temperature can rise well above the half-quantized
+                value as the system cools. Additional interactions between spins strongly
+                affect the height of this peak.
               </p>
               <p lang="ja">
-                <strong>
-                  <a href="https://arxiv.org/abs/2605.24857">本論文</a>では、
-                  Kitaev候補物質 α-RuCl₃ のスピンハミルトニアンのパラメータを、
-                  実験的な磁化曲線からデータ駆動的に決定する手法を提案した。
-                </strong>
-                ベイズ最適化と高精度な低エネルギーソルバーを組み合わせ、
-                Kitaev相互作用、非対角相互作用、Heisenberg相互作用、
-                g因子を最適化した。本研究は、量子磁性体の有効スピン模型を
-                実験データから系統的に決定する新しい道筋を与えるものである。
+                キタエフスピン液体の熱ホール効果に関する<a href="https://doi.org/10.1103/52n1-gzqp">論文</a>が
+                Physical Review Research に掲載されました。有限温度テンソルネットワーク法で熱ホール伝導度の温度依存性を調べました。
+                冷却に伴い κ<sub>xy</sub>/T は半整数量子化値を大きく超えるピークを示し、その高さはキタエフ相互作用以外のスピン間相互作用に強く依存します。
               </p>
             </div>
           </article>
@@ -300,40 +263,39 @@
         </div>
         <p class="section-note">
           <a href="papers.html">List of Publications</a>
-          <a href="https://scholar.google.co.jp/citations?user=NnGpnCwAAAAJ&hl=ja">Google Scholar</a>
-          <a href="https://arxiv.org/search/?query=misawa%2Ctakahiro&searchtype=author&abstracts=show&order=-announced_date_first&size=50">arXiv</a>
+          <a href="https://scholar.google.co.jp/citations?user=NnGpnCwAAAAJ&amp;hl=ja">Google Scholar</a>
+          <a href="https://arxiv.org/search/?query=misawa%2Ctakahiro&amp;searchtype=author&amp;abstracts=show&amp;order=-announced_date_first&amp;size=50">arXiv</a>
+          <a href="comments-on-papers-japanese.html">Comments on papers (in Japanese)</a>
         </p>
 
         <ol class="paper-list">
           <li class="paper-item">
-            <strong>Takahiro Misawa</strong>,
-            "Analytic Origin of Green-Function Compression in the Intermediate Representation",
-            <a href="https://arxiv.org/abs/2605.24814">arXiv:2605.24814</a>.
+            Tatsuki Oikawa, Kota Ido, <strong>Takahiro Misawa</strong>, Takashi Koretsune, Kazuyoshi Yoshimi,
+            "Semiautomated estimation of hydrogenic initial states for localized Wannier functions",
+            <a href="https://doi.org/10.1103/bvxw-nydy">Phys. Rev. B (accepted December 17, 2026)</a>,
+            <a href="https://arxiv.org/abs/2512.19900">arXiv:2512.19900</a>.
           </li>
           <li class="paper-item">
-            <strong>Takahiro Misawa</strong>, Ryo Tamura, Kazuyoshi Yoshimi, Youhei Yamaji,
-            "Revisiting spin Hamiltonian parameters in a Kitaev material via
-            Bayesian optimization of magnetization curves",
-            <a href="https://arxiv.org/abs/2605.24857">arXiv:2605.24857</a>.
+            <strong>Takahiro Misawa</strong>, Kota Ido, Takashi Koretsune,
+            "Topological altermagnetism in K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub>",
+            <a href="https://arxiv.org/abs/2612.16170">arXiv:2612.16170</a>.
           </li>
           <li class="paper-item">
             Tsuyoshi Okubo, Joji Nasu, <strong>Takahiro Misawa</strong>, Yukitoshi Motome,
-            "Thermal Hall transport in Kitaev spin liquids",
+            "Thermal Hall transport in the Kitaev model and its extensions",
+            <a href="https://doi.org/10.1103/52n1-gzqp">Phys. Rev. Research 8, 043240 (2026)</a>,
             <a href="https://arxiv.org/abs/2507.16558">arXiv:2507.16558</a>.
           </li>
           <li class="paper-item">
-            Xin Theng Lee, <strong>Takahiro Misawa</strong>, Mamoru Matsuo, Takeo Kato,
-            "Spin Current Generation Controlled by the Neel State in a Compensated Ferrimagnet",
-            <a href="https://arxiv.org/abs/2507.05618">arXiv:2507.05618</a>.
+            Yuma Nakanishi, Kota Ido, Satoshi Morita, <strong>Takahiro Misawa</strong>,
+            Youhei Yamaji, Tsuyoshi Okubo,
+            "Tensor network study of the thermal Hall effect in the kagome antiferromagnet",
+            <a href="https://arxiv.org/abs/2612.06856">arXiv:2612.06856</a>.
           </li>
           <li class="paper-item">
-            <strong>Takahiro Misawa</strong>, Ai Koizumi, Ryo Tamura, Kazuyoshi Yoshimi,
-            "Exploring utilization of generative AI for research and education
-            in data-driven materials science",
-            <a href="https://doi.org/10.1080/27660400.2025.2535956">
-              Sci. Technol. Adv. Mater.: Methods 5, 2535956 (2025)
-            </a>,
-            <a href="https://arxiv.org/abs/2504.08817">arXiv:2504.08817</a>.
+            <strong>Takahiro Misawa</strong>,
+            "AI-agent-driven development of scientific software: a case study with determinant quantum Monte Carlo",
+            <a href="https://doi.org/10.51094/jxiv.6717">Jxiv preprint, 10.51094/jxiv.6717 (2026)</a>.
           </li>
         </ol>
       </section>
@@ -361,6 +323,17 @@
             <div class="software-links">
               <a href="https://github.com/tmisawa/Julia-mVMC">GitHub</a>
               <a href="https://github.com/tmisawa/Julia-mVMC/releases">Releases</a>
+            </div>
+          </article>
+
+          <article class="software-item">
+            <h3>SAI-QMC</h3>
+            <p>Finite-temperature determinant quantum Monte Carlo for the
+              half-filled Hubbard model on bipartite lattices.</p>
+            <div class="software-links">
+              <a href="https://github.com/tmisawa/SAI-QMC">GitHub</a>
+              <a href="https://github.com/tmisawa/SAI-QMC/releases">Releases</a>
+              <a href="https://doi.org/10.51094/jxiv.6717">Jxiv preprint</a>
             </div>
           </article>
 
