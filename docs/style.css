@@ -69,7 +69,8 @@ a:hover {
 }
 
 .site-nav a {
-  color: var(--muted);
+  color: var(--text);
+  font-weight: 600;
   text-decoration: none;
 }
 
@@ -663,6 +664,12 @@ a.pub-tag:hover {
   font-size: 0.9rem;
 }
 
+@media (max-width: 800px) {
+  .site-nav {
+    column-gap: 18px;
+  }
+}
+
 @media (max-width: 760px) {
   .site-header {
     position: static;
@@ -724,5 +731,11 @@ a.pub-tag:hover {
   .timeline-item {
     grid-template-columns: 1fr;
     gap: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .site-nav {
+    column-gap: 14px;
   }
 }
