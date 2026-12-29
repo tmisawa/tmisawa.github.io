@@ -280,18 +280,20 @@ main {
 
 .news-item-with-media {
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 1fr);
   gap: 28px;
   align-items: start;
 }
 
 .news-media {
+  width: 30vw;
+  max-width: 365px;
   margin: 4px 0 0;
 }
 
 .news-media img {
   display: block;
-  width: min(220px, 100%);
+  width: 100%;
   height: auto;
 }
 
@@ -712,16 +714,13 @@ a.pub-tag:hover {
   }
 
   .news-item-with-media {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
 
   .news-media {
-    margin-top: 0;
-  }
-
-  .news-media img {
-    width: min(180px, 68vw);
+    width: 100%;
+    margin: 0 auto;
   }
 
   .software-grid {
