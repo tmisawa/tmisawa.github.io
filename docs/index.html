@@ -193,18 +193,19 @@
               <h3>AI-DiracQ v0.1.1 is available</h3>
               <p>
                 <strong>
-                  <a href="https://github.com/tmisawa/AI-DiracQ">AI-DiracQ</a> lets AI agents and scripts
-                  calculate commutators of quantum operators in a local Wolfram kernel.
+                  <a href="https://github.com/tmisawa/AI-DiracQ">AI-DiracQ</a> is software for computing
+                  commutators of quantum operators from scripts or through AI agents.
                 </strong>
-                This lightweight, unofficial adaptation of DiracQ supports Pauli matrices, fermions,
-                bosons and Hubbard X operators.
-                The new <a href="https://tmisawa.github.io/AI-DiracQ/#first">usage guide</a> shows how
-                to derive a three-spin term from the commutator of two adjacent bond terms in the Kitaev model.
+                This lightweight version of DiracQ runs in a local Wolfram kernel and supports Pauli
+                matrices, fermions, bosons and Hubbard X operators.
+                A <a href="https://tmisawa.github.io/AI-DiracQ/#first">worked example</a> shows how a
+                three-spin term arises from the commutation relation between two adjacent bond terms
+                in the Kitaev model.
               </p>
               <p lang="ja">
                 <strong><a href="https://github.com/tmisawa/AI-DiracQ">AI-DiracQ</a> を使うと、AIエージェントやスクリプトから、手元の Wolfram カーネルで量子演算子の交換子を計算できます。</strong>
-                DiracQ の非公式な軽量版で、パウリ行列、フェルミオン、ボゾン、Hubbard の X 演算子に対応しています。
-                今回公開した<a href="https://tmisawa.github.io/AI-DiracQ/ja.html#first">使用例</a>では、Kitaev 模型で隣り合う二つの相互作用項の交換子から三スピン項を導きます。
+                DiracQ の軽量版で、パウリ行列、フェルミオン、ボゾン、Hubbard の X 演算子に対応しています。
+                <a href="https://tmisawa.github.io/AI-DiracQ/ja.html#first">使用例</a>では、Kitaev 模型で隣り合う二つの相互作用項の交換関係から三スピン項が出てくる例を紹介しています。
               </p>
             </div>
           </article>
@@ -221,16 +222,19 @@
               <p>
                 <strong>
                   <a href="https://github.com/issp-center-dev/HPhi/releases/tag/v4.0.0">HΦ v4.0.0</a>
-                  lets you select a symmetry sector for exact diagonalization.
+                  now supports exact diagonalization in a chosen symmetry sector.
                 </strong>
-                For example, you can use translation symmetry to compute the lowest energy at each
-                crystal momentum. You can also calculate finite-temperature properties within a
-                sector and follow the real-time evolution if the Hamiltonian preserves the chosen symmetry.
+                For example, you can use translation symmetry to find the lowest energy at each crystal
+                momentum. Within a sector, you can also calculate finite-temperature properties and
+                follow the real-time evolution if the Hamiltonian preserves the chosen symmetry.
+                Expert mode also supports <i>N</i>-body correlation functions. In calculations without
+                symmetry reduction, you can include <i>N</i>-body interactions in the Hamiltonian.
               </p>
               <p lang="ja">
                 <strong><a href="https://github.com/issp-center-dev/HPhi/releases/tag/v4.0.0">HΦ v4.0.0</a> では、対称性セクターを指定して厳密対角化を行えるようになりました。</strong>
                 例えば、並進対称性を利用して、結晶運動量ごとに最低エネルギーを求めることができます。
                 指定したセクター内で有限温度の物理量も計算できます。各時刻のハミルトニアンが選んだ対称性を保つ場合は、実時間発展も追えます。
+                また、Expert モードでは <i>N</i> 体相関関数を計算できます。対称性セクターを指定しない場合は、ハミルトニアンに <i>N</i> 体相互作用を加えることもできます。
               </p>
             </div>
           </article>
@@ -282,17 +286,19 @@
               <p>
                 <strong>
                   <a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a>
-                  now supports grand canonical variational Monte Carlo calculations, in which the
-                  particle number can fluctuate.
+                  now supports backflow wave functions and grand-canonical (GC) wave functions.
                 </strong>
-                You can include pair creation and annihilation terms in the Hamiltonian and measure
-                anomalous correlation functions. The release also adds support for backflow correlation
-                factors with real or complex variational parameters.
+                At fixed particle number, backflow correlation factors can have real or complex
+                variational parameters. GC wave functions allow the particle number to fluctuate,
+                so you can include pair creation and annihilation terms in the Hamiltonian and
+                measure anomalous correlation functions. In Expert mode, you can also include
+                <i>N</i>-body interactions and calculate <i>N</i>-body correlation functions.
               </p>
               <p lang="ja">
-                <strong><a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a> では、粒子数を固定しないグランドカノニカル変分モンテカルロ計算ができるようになりました。</strong>
-                ハミルトニアンに対生成・対消滅項を含めることができ、異常相関関数も測定できます。
-                また、実数または複素数の変分パラメータを持つ BackFlow 相関因子に対応しました。
+                <strong><a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a> では、Backflow 波動関数とグランドカノニカル（GC）波動関数が使えるようになりました。</strong>
+                粒子数を固定した計算では、Backflow 相関因子の変分パラメータに実数と複素数のどちらも使えます。
+                GC 波動関数では粒子数が揺らぐため、ハミルトニアンに対生成・対消滅項を含めることができ、異常相関関数も測定できます。
+                また、Expert モードでは <i>N</i> 体相互作用を含む模型を扱い、<i>N</i> 体相関関数を計算できます。
               </p>
             </div>
           </article>
@@ -795,8 +801,8 @@
 
           <article class="software-item">
             <h3>AI-DiracQ</h3>
-            <p>Unofficial adaptation of DiracQ that lets AI agents compute
-              commutators in a local Wolfram kernel.</p>
+            <p>Software for computing commutators of quantum operators
+              from scripts or through AI agents.</p>
             <div class="software-links">
               <a href="https://github.com/tmisawa/AI-DiracQ">GitHub</a>
               <a href="https://tmisawa.github.io/AI-DiracQ/">Usage guide</a>
