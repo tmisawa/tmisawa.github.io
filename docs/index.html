@@ -227,6 +227,8 @@
                 For example, you can use translation symmetry to find the lowest energy at each crystal
                 momentum. Within a sector, you can also calculate finite-temperature properties and
                 follow the real-time evolution if the Hamiltonian preserves the chosen symmetry.
+                HΦ now supports parallel full diagonalization with ELPA on CPUs and GPUs.
+                GPU calculations require a GPU-enabled build of ELPA.
                 Expert mode also supports <i>N</i>-body correlation functions. In calculations without
                 symmetry reduction, you can include <i>N</i>-body interactions in the Hamiltonian.
               </p>
@@ -234,6 +236,7 @@
                 <strong><a href="https://github.com/issp-center-dev/HPhi/releases/tag/v4.0.0">HΦ v4.0.0</a> では、対称性セクターを指定して厳密対角化を行えるようになりました。</strong>
                 例えば、並進対称性を利用して、結晶運動量ごとに最低エネルギーを求めることができます。
                 指定したセクター内で有限温度の物理量も計算できます。各時刻のハミルトニアンが選んだ対称性を保つ場合は、実時間発展も追えます。
+                全対角化には並列固有値ソルバー ELPA が使えるようになりました。CPU に加え、GPU 対応版の ELPA を使えば GPU でも計算できます。
                 また、Expert モードでは <i>N</i> 体相関関数を計算できます。対称性セクターを指定しない場合は、ハミルトニアンに <i>N</i> 体相互作用を加えることもできます。
               </p>
             </div>
@@ -288,15 +291,13 @@
                   <a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a>
                   now supports backflow wave functions and grand-canonical (GC) wave functions.
                 </strong>
-                At fixed particle number, backflow correlation factors can have real or complex
-                variational parameters. GC wave functions allow the particle number to fluctuate,
+                GC wave functions allow the particle number to fluctuate,
                 so you can include pair creation and annihilation terms in the Hamiltonian and
                 measure anomalous correlation functions. In Expert mode, you can also include
                 <i>N</i>-body interactions and calculate <i>N</i>-body correlation functions.
               </p>
               <p lang="ja">
                 <strong><a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a> では、Backflow 波動関数とグランドカノニカル（GC）波動関数が使えるようになりました。</strong>
-                粒子数を固定した計算では、Backflow 相関因子の変分パラメータに実数と複素数のどちらも使えます。
                 GC 波動関数では粒子数が揺らぐため、ハミルトニアンに対生成・対消滅項を含めることができ、異常相関関数も測定できます。
                 また、Expert モードでは <i>N</i> 体相互作用を含む模型を扱い、<i>N</i> 体相関関数を計算できます。
               </p>
