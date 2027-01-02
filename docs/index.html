@@ -228,15 +228,14 @@
                 momentum. Within a sector, you can also calculate finite-temperature properties and
                 follow the real-time evolution if the Hamiltonian preserves the chosen symmetry.
                 With the parallel eigensolver ELPA, HΦ can now perform full diagonalization on GPUs as well as CPUs.
-                Expert mode also supports <i>N</i>-body correlation functions. In calculations without
-                symmetry reduction, you can include <i>N</i>-body interactions in the Hamiltonian.
+                HΦ can also compute <i>N</i>-body correlation functions and handle <i>N</i>-body interactions.
               </p>
               <p lang="ja">
                 <strong><a href="https://github.com/issp-center-dev/HPhi/releases/tag/v4.0.0">HΦ v4.0.0</a> では、対称性セクターを指定して厳密対角化を行えるようになりました。</strong>
                 例えば、並進対称性を利用して、結晶運動量ごとに最低エネルギーを求めることができます。
                 指定したセクター内で有限温度の物理量も計算できます。各時刻のハミルトニアンが選んだ対称性を保つ場合は、実時間発展も追えます。
                 並列固有値ソルバー ELPA を用いて、GPU でも全対角化ができるようになりました。
-                また、Expert モードでは <i>N</i> 体相関関数を計算できます。対称性セクターを指定しない場合は、ハミルトニアンに <i>N</i> 体相互作用を加えることもできます。
+                また、<i>N</i> 体相関関数/<i>N</i> 体相互作用の計算にも対応しました。
               </p>
             </div>
           </article>
@@ -268,10 +267,10 @@
                 of correlated materials.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/bvxw-nydy">本論文</a>では、最大局在化ワニエ関数の構成に必要な初期軌道を半自動で決定する手法を提案した。</strong>
-                Γ点のブロッホ波動関数をもとに、クラスタリングによって軌道の中心位置を決め、ニューラルネットワークを用いて軌道の形状を推定する。
-                この手法をcif2qewanに実装し、シリコンから複雑な構造をもつ有機導体 (TMTTF)<sub>2</sub>PF<sub>6</sub> まで、幅広い物質で物理的に解釈しやすいワニエ関数が得られることを示した。
-                本手法は、多数の強相関物質の低エネルギー有効模型を系統的に構築する際に役立つと期待される。
+                <strong><a href="https://doi.org/10.1103/bvxw-nydy">本論文</a>では、最大局在化ワニエ関数の構成に必要な初期軌道を半自動で決定する手法を提案しました。</strong>
+                Γ点のブロッホ波動関数をもとに、クラスタリングによって軌道の中心位置を決め、ニューラルネットワークを用いて軌道の形状を推定します。
+                この手法をcif2qewanに実装し、シリコンから複雑な構造をもつ有機導体 (TMTTF)<sub>2</sub>PF<sub>6</sub> まで、幅広い物質で物理的に解釈しやすいワニエ関数が得られることを示しました。
+                本手法は、多数の強相関物質の低エネルギー有効模型を系統的に構築する際に役立つと期待されます。
               </p>
             </div>
           </article>
@@ -290,14 +289,13 @@
                   <a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a>
                   now supports backflow wave functions and grand-canonical (GC) wave functions.
                 </strong>
-                GC wave functions allow the particle number to fluctuate,
-                so you can include pair creation and annihilation terms in the Hamiltonian and
+                With GC wave functions, you can include pair creation and annihilation terms in the Hamiltonian and
                 measure anomalous correlation functions. In Expert mode, you can also include
                 <i>N</i>-body interactions and calculate <i>N</i>-body correlation functions.
               </p>
               <p lang="ja">
                 <strong><a href="https://github.com/issp-center-dev/mVMC/releases/tag/v1.5.0">mVMC v1.5.0</a> では、Backflow 波動関数とグランドカノニカル（GC）波動関数が使えるようになりました。</strong>
-                GC 波動関数では粒子数が揺らぐため、ハミルトニアンに対生成・対消滅項を含めることができ、異常相関関数も測定できます。
+                GC 波動関数では、ハミルトニアンに対生成・対消滅項を含めることができ、異常相関関数も測定できます。
                 また、Expert モードでは <i>N</i> 体相互作用を含む模型を扱い、<i>N</i> 体相関関数を計算できます。
               </p>
             </div>
@@ -321,19 +319,20 @@
                   using <i>ab initio</i> calculations, we show that altermagnetism and nontrivial band topology
                   coexist in K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub> even without spin–orbit coupling.
                 </strong>
-                The key to this coexistence is the collinear block antiferromagnetic order, which gives rise
-                to spin-polarized Su–Schrieffer–Heeger chains with a quantized Zak phase.
+                The key to this coexistence is the collinear block antiferromagnetic order.
+                We show that this order gives rise to spin-polarized Su–Schrieffer–Heeger chains
+                and that the Zak phase of each chain is quantized.
                 We also show that spin-polarized edge states appear when the chains are cut at the longer
                 Fe–Fe bonds.
                 Our findings suggest that other materials with block antiferromagnetic order are promising
                 candidates for topological altermagnetism.
               </p>
               <p lang="ja">
-                <strong><a href="https://arxiv.org/abs/2612.16170">本論文</a>では、第一原理計算により、K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub>においてスピン軌道相互作用がなくても交替磁性と非自明なバンドトポロジーが共存することを示した。</strong>
-                この共存の鍵は、コリニアなブロック型反強磁性秩序にある。
-                この磁気秩序によってスピン偏極したSu–Schrieffer–Heeger鎖が形成され、各鎖のZak位相が量子化される。
-                さらに、Fe原子間の距離が長い結合で鎖を切断すると、スピン偏極した端状態が現れることを示した。
-                これらの結果は、他のブロック型反強磁性体もトポロジカルな交替磁性体の有望な候補となりうることを示唆している。
+                <strong><a href="https://arxiv.org/abs/2612.16170">本論文</a>では、第一原理計算により、K<sub>3</sub>Fe<sub>2</sub>Se<sub>4</sub>においてスピン軌道相互作用がなくても交替磁性と非自明なバンドトポロジーが共存することを示しました。</strong>
+                この共存の鍵は、コリニアなブロック型反強磁性秩序にあります。
+                この磁気秩序によってスピン偏極したSu–Schrieffer–Heeger鎖が形成され、各鎖のZak位相が量子化されることを示しました。
+                さらに、Fe原子間の距離が長い結合で鎖を切断すると、スピン偏極した端状態が現れることを見いだしました。
+                これらの結果は、他のブロック型反強磁性体もトポロジカルな交替磁性体の有望な候補となりうることを示唆しています。
               </p>
             </div>
           </article>
@@ -347,7 +346,7 @@
             <div class="news-copy">
               <time datetime="2026-12-08">2026. Dec. 8</time>
               <h3>
-                Paper on thermal Hall transport in the extended Kitaev model in Physical Review Research!
+                Paper on thermal Hall transport in the extended Kitaev model is published in Physical Review Research!
               </h3>
               <p>
                 <strong>
@@ -358,16 +357,17 @@
                 Using a finite-temperature tensor network method, we find that even in the pure Kitaev model,
                 the ratio κ<sub>xy</sub>/T peaks well above the half-quantized value at intermediate
                 temperatures.
-                We also show that two off-diagonal spin interactions, positive Γ and negative Γ′, enhance this
-                peak through different microscopic mechanisms.
-                Our approach provides a framework for interpreting thermal Hall measurements in Kitaev
-                materials such as α-RuCl<sub>3</sub> without assuming which excitations carry heat.
+                We also find that off-diagonal interactions can further enhance this peak.
+                Our method yields the thermal Hall conductivity directly from the energy current along
+                the edge without assuming which excitations carry heat.
+                We expect this approach to enable quantitative analysis of the thermal Hall effect
+                using microscopic spin models.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/52n1-gzqp">本論文</a>では、拡張Kitaev模型における熱ホール伝導度の温度依存性と磁場依存性を調べた。</strong>
-                有限温度テンソルネットワーク法により、純粋なKitaev模型でも、熱ホール伝導度を温度で割った量 κ<sub>xy</sub>/T が中間温度領域で半整数量子化値を大きく超えるピークを示すことを見出した。
-                さらに、非対角相互作用 Γ が正の場合と Γ′ が負の場合とで、ピークが増大する機構が異なることを明らかにした。
-                本手法により、熱を運ぶ励起をあらかじめ仮定することなく、α-RuCl<sub>3</sub>などのKitaev物質における熱ホール効果の実験結果を解析できる。
+                <strong><a href="https://doi.org/10.1103/52n1-gzqp">本論文</a>では、拡張Kitaev模型における熱ホール伝導度の温度依存性と磁場依存性を調べました。</strong>
+                有限温度テンソルネットワーク法により、純粋なKitaev模型でも、熱ホール伝導度を温度で割った量 κ<sub>xy</sub>/T が中間温度領域で半整数量子化値を大きく超えるピークを示すことを明らかにしました。
+                また、非対角相互作用がこのピークをさらに高めうることも見出しました。
+                本手法では、熱を運ぶ励起をあらかじめ仮定せずに、系の端に沿ったエネルギー流から熱ホール伝導度を直接求められるため、微視的なスピン模型に基づいて熱ホール効果を定量的に解析できると期待されます。
               </p>
             </div>
           </article>
@@ -396,9 +396,9 @@
                 distinguish the low-energy excitations of the two states.
               </p>
               <p lang="ja">
-                <strong><a href="https://arxiv.org/abs/2612.06856">本論文</a>では、スピン1/2のカゴメ反強磁性体における1/3および1/9磁化プラトー近傍の熱ホール効果を調べた。</strong>
-                テンソルネットワーク法による計算から、1/3磁化プラトーでは低温でも熱流が系の端に局在する一方、1/9磁化プラトーでは温度の低下とともに系の内部へと広がることを見出した。
-                これらの結果は、熱ホール効果の測定が二つの磁化プラトー状態における低エネルギー励起の違いを探る手がかりとなることを示唆している。
+                <strong><a href="https://arxiv.org/abs/2612.06856">本論文</a>では、スピン1/2のカゴメ反強磁性体における1/3および1/9磁化プラトー近傍の熱ホール効果を調べました。</strong>
+                テンソルネットワーク法による計算から、1/3磁化プラトーでは低温でも熱流が系の端に局在する一方、1/9磁化プラトーでは温度の低下とともに系の内部へと広がることを見いだしました。
+                これらの結果は、熱ホール効果の測定が二つの磁化プラトー状態における低エネルギー励起の違いを探る手がかりとなることを示唆しています。
               </p>
             </div>
           </article>
@@ -430,10 +430,10 @@
                 software with AI agents.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.51094/jxiv.6717">本論文</a>では、行列式量子モンテカルロ法を例に、AIコーディングエージェントが研究に使える科学技術計算ソフトウェアを一から開発できるかを検証した。</strong>
-                AIMHack 2026では、研究者の監督のもとでAIエージェントがハバード模型の計算プログラムを3日間で開発し、厳密対角化法の結果を再現した。
-                開発記録の分析から、アルゴリズムの詳細な導出を事前に用意し、実装の各段階でテストを行うことが重要であるとわかった。
-                <a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a>で公開したソースコードと開発記録は、研究者がAIエージェントを活用して独自の計算プログラムを開発・検証する際の指針となる。
+                <strong><a href="https://doi.org/10.51094/jxiv.6717">本論文</a>では、行列式量子モンテカルロ法を例に、AIコーディングエージェントが研究に使える科学技術計算ソフトウェアを一から開発できるかを検証しました。</strong>
+                AIMHack 2026では、研究者の監督のもとでAIエージェントがハバード模型の計算プログラムを3日間で開発し、厳密対角化法の結果を再現しました。
+                開発記録の分析から、アルゴリズムの詳細な導出を事前に用意し、実装の各段階でテストを行うことが重要だとわかりました。
+                <a href="https://github.com/tmisawa/SAI-QMC">SAI-QMC</a>で公開したソースコードと開発記録は、研究者がAIエージェントを活用して独自の計算プログラムを開発・検証する際の指針となります。
               </p>
               <p class="release-note">
                 First release: <a href="https://github.com/tmisawa/SAI-QMC/releases/tag/v0.1">SAI-QMC v0.1</a>
@@ -470,11 +470,11 @@
                 magnets from experimental data.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/s9sc-4m5y">本論文</a>では、Kitaev候補物質 α-RuCl<sub>3</sub> のスピンハミルトニアンのパラメータを、実験で得られた磁化曲線からデータ駆動的に決定する手法を提案した。</strong>
-                ベイズ最適化と高精度な低エネルギーソルバーを組み合わせ、Kitaev相互作用、非対角相互作用、Heisenberg相互作用、<i>g</i> 因子を最適化した。
-                その結果、磁化曲線はKitaev相互作用 <i>K</i> の大きさにあまり依存しないことを見出した。
-                さらに、スピン構造因子と磁化率の計算結果を実験と比較し、磁化曲線を再現する5組の中から最適なパラメータセットを同定した。
-                本研究は、量子磁性体の有効スピン模型を実験データから系統的に決定する新しい道筋を与えるものである。
+                <strong><a href="https://doi.org/10.1103/s9sc-4m5y">本論文</a>では、Kitaev候補物質 α-RuCl<sub>3</sub> のスピンハミルトニアンのパラメータを、実験で得られた磁化曲線からデータ駆動的に決定する手法を提案しました。</strong>
+                ベイズ最適化と高精度な低エネルギーソルバーを組み合わせ、Kitaev相互作用、非対角相互作用、Heisenberg相互作用、<i>g</i> 因子を最適化しました。
+                その結果、磁化曲線はKitaev相互作用 <i>K</i> の大きさにあまり依存しないことを見いだしました。
+                さらに、スピン構造因子と磁化率の計算結果を実験と比較し、磁化曲線を再現する5組の中から最適なパラメータセットを同定しました。
+                本研究は、量子磁性体の有効スピン模型を実験データから系統的に決定する新しい道筋を示しています。
               </p>
             </div>
           </article>
@@ -506,12 +506,12 @@
                 spintronic memory devices that store information without a net magnetization.
               </p>
               <p lang="ja">
-                <strong><a href="https://doi.org/10.1103/52g1-n617">本論文</a>では、補償フェリ磁性体と通常金属からなる接合系におけるスピン輸送を理論的に調べ、反強磁性的なスピン配列にもかかわらずゼロ磁場でスピンゼーベック効果が生じることを見出した。</strong>
-                補償フェリ磁性体では、基底状態で二つの副格子の磁化が打ち消し合う。
-                一方、二つの副格子は非等価であるため、マグノンは等方的なスピン分裂を示す。
-                このスピン分裂に起因するスピンゼーベック信号の符号は、Néel状態を切り替えると反転する。
-                また、スピンポンピングの共鳴周波数もNéel状態に依存する。
-                これらの結果は、補償フェリ磁性体が正味の磁化を伴わないスピントロニクスメモリ素子の有望な構成要素となる可能性を示している。
+                <strong><a href="https://doi.org/10.1103/52g1-n617">本論文</a>では、補償フェリ磁性体と通常金属からなる接合系におけるスピン輸送を理論的に調べ、反強磁性的なスピン配列にもかかわらずゼロ磁場でスピンゼーベック効果が生じることを見いだしました。</strong>
+                補償フェリ磁性体では、基底状態で二つの副格子の磁化が打ち消し合います。
+                一方、二つの副格子は非等価であるため、マグノンは等方的なスピン分裂を示します。
+                このスピン分裂に起因するスピンゼーベック信号の符号は、Néel状態を切り替えると反転します。
+                また、スピンポンピングの共鳴周波数もNéel状態に依存します。
+                これらの結果は、補償フェリ磁性体が正味の磁化を伴わないスピントロニクスメモリ素子の有望な構成要素となる可能性を示しています。
               </p>
             </div>
           </article>
@@ -537,16 +537,16 @@
                 repulsive Hubbard model on bipartite lattices.
                 From the distribution of partition function zeros, we prove that a suitable external field
                 opens an energy gap that remains finite in the thermodynamic limit.
-                This result leads to an efficient quantum algorithm for estimating ground-state energies.
-                This opens a route to quantum simulations of systems such as the interacting Hofstadter model,
-                for which no sign-problem-free quantum Monte Carlo method is known.
+                We use this gap to derive an efficient quantum algorithm for estimating ground-state energies.
+                This result suggests that quantum algorithms could be useful for simulating systems such as
+                the interacting Hofstadter model, for which no sign-problem-free quantum Monte Carlo method is known.
               </p>
               <p lang="ja">
-                <strong><a href="https://arxiv.org/abs/2609.23942">本論文</a>では、イジング模型に対して証明されたリー・ヤンの定理を、相互作用するフェルミオン系の広いクラスに拡張した。</strong>
-                この定理は、引力ハバード模型や二部格子上のハーフフィリングの斥力ハバード模型などに適用できる。
-                外場を複素数に拡張して分配関数の零点の分布を調べ、適切な外場を加えると熱力学極限でも有限のエネルギーギャップが開くことを示した。
-                この結果から、基底状態エネルギーを効率よく推定する量子アルゴリズムを導いた。
-                この手法は、相互作用のあるHofstadter模型など、符号問題を回避できる量子モンテカルロ法が知られていない系の研究にも応用できる。
+                <strong><a href="https://arxiv.org/abs/2609.23942">本論文</a>では、イジング模型に対して証明されたリー・ヤンの定理を、相互作用するフェルミオン系の広いクラスに拡張しました。</strong>
+                この定理は、引力ハバード模型や二部格子上のハーフフィリングの斥力ハバード模型などに適用できます。
+                外場を複素数に拡張して分配関数の零点の分布を調べ、適切な外場を加えると熱力学極限でも有限のエネルギーギャップが開くことを示しました。
+                このギャップを利用して、基底状態エネルギーを効率よく推定する量子アルゴリズムを導きました。
+                この結果は、量子アルゴリズムが相互作用のあるHofstadter模型など、符号問題を回避できる量子モンテカルロ法が知られていない系の計算に有用である可能性を示しています。
               </p>
             </div>
           </article>
@@ -565,21 +565,22 @@
               <p>
                 <strong>
                   In this <a href="https://arxiv.org/abs/2608.03024">paper</a>,
-                  we show that exotic superconducting states, including a spin-triplet <i>p</i>-wave state,
-                  emerge when a Kitaev quantum spin liquid is doped with holes.
+                  we use the many-variable variational Monte Carlo method to show that exotic superconducting
+                  states, including a spin-triplet <i>p</i>-wave state, emerge when a Kitaev quantum spin
+                  liquid is doped with holes.
                 </strong>
-                Using the many-variable variational Monte Carlo method, we find that at low doping the
-                <i>p</i>-wave state coexists with ferromagnetism for either sign of the Kitaev interaction.
+                At low doping, the <i>p</i>-wave state coexists with ferromagnetism for either sign of
+                the Kitaev interaction.
                 For antiferromagnetic Kitaev interactions, spin-singlet <i>d</i>+i<i>d</i>-wave pairing
                 becomes dominant at intermediate doping.
                 These findings suggest that experiments on carrier-doped Kitaev materials could reveal a phase
                 in which spin-triplet superconductivity and ferromagnetism coexist.
               </p>
               <p lang="ja">
-                <strong><a href="https://arxiv.org/abs/2608.03024">本論文</a>では、Kitaev量子スピン液体にホールをドープすると、スピン三重項 <i>p</i> 波超伝導をはじめとする特異な超伝導状態が現れることを示した。</strong>
-                多変数変分モンテカルロ法を用いて、低ドープ領域ではKitaev相互作用の符号によらず、スピン三重項 <i>p</i> 波超伝導と強磁性が共存することを見出した。
-                また、Kitaev相互作用が反強磁性的な場合には、中ドープ領域でスピン一重項 <i>d</i>+i<i>d</i> 波のペアリングが支配的になることを明らかにした。
-                これらの結果は、キャリアをドープしたKitaev物質が、スピン三重項超伝導と強磁性の共存を実現する有望な候補であることを示唆している。
+                <strong><a href="https://arxiv.org/abs/2608.03024">本論文</a>では、多変数変分モンテカルロ法を用いて、Kitaev量子スピン液体にホールをドープすると、スピン三重項 <i>p</i> 波超伝導をはじめとする特異な超伝導状態が現れることを示しました。</strong>
+                低ドープ領域ではKitaev相互作用の符号によらず、スピン三重項 <i>p</i> 波超伝導と強磁性が共存することを見いだしました。
+                また、Kitaev相互作用が反強磁性的な場合には、中ドープ領域でスピン一重項 <i>d</i>+i<i>d</i> 波のペアリングが支配的になることを明らかにしました。
+                これらの結果は、キャリアをドープしたKitaev物質が、スピン三重項超伝導と強磁性の共存を実現する有望な候補であることを示唆しています。
               </p>
             </div>
           </article>
@@ -656,15 +657,10 @@
                 are naturally connected to oblate spheroidal wave functions.
               </p>
               <p lang="ja">
-                <strong>
-                  <a href="https://arxiv.org/abs/2605.24814">本論文</a>では、
-                  虚時間グリーン関数を効率よく圧縮する
-                  中間表現（IR）基底の圧縮性能の数学的起源を明らかにした。
-                </strong>
+                <strong><a href="https://arxiv.org/abs/2605.24814">本論文</a>では、虚時間グリーン関数を効率よく圧縮する中間表現（IR）基底の圧縮性能の数学的起源を明らかにしました。</strong>
                 IRカーネルの背後にある有限ラプラス変換構造を見出し、
-                IR基底関数が偏長回転楕円体波動関数と自然に結びつくことを示した。
-                本研究は、量子多体系計算におけるIR基底の有効性に
-                解析的な基礎を与えるものである。
+                IR基底関数が偏長回転楕円体波動関数と自然に結びつくことを示しました。
+                本研究は、量子多体系計算におけるIR基底の有効性に解析的な基礎を与えます。
               </p>
             </div>
           </article>
