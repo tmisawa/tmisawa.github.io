@@ -227,8 +227,7 @@
                 For example, you can use translation symmetry to find the lowest energy at each crystal
                 momentum. Within a sector, you can also calculate finite-temperature properties and
                 follow the real-time evolution if the Hamiltonian preserves the chosen symmetry.
-                HΦ now supports parallel full diagonalization with ELPA on CPUs and GPUs.
-                GPU calculations require a GPU-enabled build of ELPA.
+                With the parallel eigensolver ELPA, HΦ can now perform full diagonalization on GPUs as well as CPUs.
                 Expert mode also supports <i>N</i>-body correlation functions. In calculations without
                 symmetry reduction, you can include <i>N</i>-body interactions in the Hamiltonian.
               </p>
@@ -236,7 +235,7 @@
                 <strong><a href="https://github.com/issp-center-dev/HPhi/releases/tag/v4.0.0">HΦ v4.0.0</a> では、対称性セクターを指定して厳密対角化を行えるようになりました。</strong>
                 例えば、並進対称性を利用して、結晶運動量ごとに最低エネルギーを求めることができます。
                 指定したセクター内で有限温度の物理量も計算できます。各時刻のハミルトニアンが選んだ対称性を保つ場合は、実時間発展も追えます。
-                全対角化には並列固有値ソルバー ELPA が使えるようになりました。CPU に加え、GPU 対応版の ELPA を使えば GPU でも計算できます。
+                並列固有値ソルバー ELPA を用いて、GPU でも全対角化ができるようになりました。
                 また、Expert モードでは <i>N</i> 体相関関数を計算できます。対称性セクターを指定しない場合は、ハミルトニアンに <i>N</i> 体相互作用を加えることもできます。
               </p>
             </div>
